@@ -1,5 +1,7 @@
+import AppRoutes from "./app/routes";
+
 const App = () => {
-  return <div>App Set Up</div>;
+  return <AppRoutes />;
 };
 
 export default App;
