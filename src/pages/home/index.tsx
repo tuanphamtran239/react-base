@@ -3,7 +3,7 @@ import MainLayout from "@/app/layouts/main-layout"
 const HomePage = () => {
   return (
     <MainLayout>
-       <div>HomePage</div>
+       <div className="text-amber-300">HomePage</div>
     </MainLayout>
   )
 }

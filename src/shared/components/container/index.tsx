@@ -1,5 +1,4 @@
 import React from "react";
-import "./style.css";
 
 interface ContainerProps {
   children: React.ReactNode;
@@ -7,8 +6,8 @@ interface ContainerProps {
 
 const Container = ({ children }: ContainerProps) => {
   return (
-    <div className="box">
-      <div className="container">{children}</div>
+    <div className="flex justify-center">
+      <div className="w-full max-w-250">{children}</div>
     </div>
   );
 };
