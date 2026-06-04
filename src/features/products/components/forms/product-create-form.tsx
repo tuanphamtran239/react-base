@@ -1,6 +1,7 @@
 import { useForm } from "react-hook-form";
 import * as z from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { Button } from 'antd'
 
 const productSchema = z.object({
     title: z.string().min(2, "Title must be at least 2 characters.")
@@ -24,7 +25,7 @@ const ProductCreateForm = ({ onSubmitHandler }: ProductCreateFormProps) => {
     <form onSubmit={handleSubmit(onSubmitHandler)}>
       <input placeholder="title" {...register('title')} />
       { errors.title && <div style={{ color: 'red' }}>{errors.title.message}</div> }
-      <button>Create Product</button>
+      <Button type="primary" >Create Product</Button>
     </form>
   );
 };
